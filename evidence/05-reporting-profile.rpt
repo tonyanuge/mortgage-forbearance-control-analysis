@@ -1,0 +1,98 @@
+﻿ReportingMonthEnd BalanceSourceRows    BalanceRejectedRows  BalanceStatus RepaymentSourceRows  RepaymentRejectedRows RepaymentStatus
+----------------- -------------------- -------------------- ------------- -------------------- --------------------- ---------------
+2025-01-31        NULL                 NULL                 NO_DATA       6236                 7                     BLOCKED
+2025-02-28        NULL                 NULL                 NO_DATA       5787                 5                     BLOCKED
+2025-03-31        NULL                 NULL                 NO_DATA       6260                 3                     BLOCKED
+2025-04-30        NULL                 NULL                 NO_DATA       6258                 2                     BLOCKED
+2025-05-31        NULL                 NULL                 NO_DATA       6297                 7                     BLOCKED
+2025-06-30        NULL                 NULL                 NO_DATA       6140                 1                     BLOCKED
+2025-07-31        NULL                 NULL                 NO_DATA       6492                 2                     BLOCKED
+2025-08-31        NULL                 NULL                 NO_DATA       6344                 3                     BLOCKED
+2025-09-30        NULL                 NULL                 NO_DATA       6117                 3                     BLOCKED
+2025-10-31        NULL                 NULL                 NO_DATA       6374                 3                     BLOCKED
+2025-11-30        NULL                 NULL                 NO_DATA       6271                 1                     BLOCKED
+2025-12-31        NULL                 NULL                 NO_DATA       6285                 1                     BLOCKED
+2026-01-31        NULL                 NULL                 NO_DATA       6346                 5                     BLOCKED
+2026-02-28        NULL                 NULL                 NO_DATA       5844                 2                     BLOCKED
+2026-03-31        NULL                 NULL                 NO_DATA       6457                 4                     BLOCKED
+2026-04-30        NULL                 NULL                 NO_DATA       6104                 4                     BLOCKED
+2026-05-31        NULL                 NULL                 NO_DATA       6326                 6                     BLOCKED
+2026-06-30        65000                23                   BLOCKED       6229                 2                     BLOCKED
+2026-07-31        65000                24                   BLOCKED       6345                 5                     BLOCKED
+2026-08-31        65000                26                   BLOCKED       6378                 2                     BLOCKED
+2026-09-30        65000                27                   BLOCKED       5110                 2                     BLOCKED
+
+IssueCode                ExceptionRecords
+------------------------ --------------------
+NEGATIVE_OUTSTANDING     100
+
+IssueCode             ExceptionRecords
+--------------------- --------------------
+NEGATIVE_SCHEDULED    70
+
+PeriodEndDate LoanCount            OutstandingBalance                      ArrearsBalance                          LoansInArrears       ScheduledRepayment                      ArrearsAsPercentOfOutstanding
+------------- -------------------- --------------------------------------- --------------------------------------- -------------------- --------------------------------------- ---------------------------------------
+
+ReportingMonthEnd SourceRows           DistinctSourceDates EarliestSourceDate LatestSourceDate SourceDateCoverageFlag
+----------------- -------------------- ------------------- ------------------ ---------------- ----------------------
+2025-01-31        6236                 31                  2025-01-01         2025-01-31       REACHED_MONTH_END
+2025-02-28        5787                 28                  2025-02-01         2025-02-28       REACHED_MONTH_END
+2025-03-31        6260                 31                  2025-03-01         2025-03-31       REACHED_MONTH_END
+2025-04-30        6258                 30                  2025-04-01         2025-04-30       REACHED_MONTH_END
+2025-05-31        6297                 31                  2025-05-01         2025-05-31       REACHED_MONTH_END
+2025-06-30        6140                 30                  2025-06-01         2025-06-30       REACHED_MONTH_END
+2025-07-31        6492                 31                  2025-07-01         2025-07-31       REACHED_MONTH_END
+2025-08-31        6344                 31                  2025-08-01         2025-08-31       REACHED_MONTH_END
+2025-09-30        6117                 30                  2025-09-01         2025-09-30       REACHED_MONTH_END
+2025-10-31        6374                 31                  2025-10-01         2025-10-31       REACHED_MONTH_END
+2025-11-30        6271                 30                  2025-11-01         2025-11-30       REACHED_MONTH_END
+2025-12-31        6285                 31                  2025-12-01         2025-12-31       REACHED_MONTH_END
+2026-01-31        6346                 31                  2026-01-01         2026-01-31       REACHED_MONTH_END
+2026-02-28        5844                 28                  2026-02-01         2026-02-28       REACHED_MONTH_END
+2026-03-31        6457                 31                  2026-03-01         2026-03-31       REACHED_MONTH_END
+2026-04-30        6104                 30                  2026-04-01         2026-04-30       REACHED_MONTH_END
+2026-05-31        6326                 31                  2026-05-01         2026-05-31       REACHED_MONTH_END
+2026-06-30        6229                 30                  2026-06-01         2026-06-30       REACHED_MONTH_END
+2026-07-31        6345                 31                  2026-07-01         2026-07-31       REACHED_MONTH_END
+2026-08-31        6378                 31                  2026-08-01         2026-08-31       REACHED_MONTH_END
+2026-09-30        5110                 25                  2026-09-01         2026-09-25       REVIEW_SOURCE_CUTOFF
+
+TableName                                                                                                                        LatestCapture               Captures
+-------------------------------------------------------------------------------------------------------------------------------- --------------------------- --------------------
+ActivityNote                                                                                                                     2026-11-06 11:09:41         1
+ArrearsAgeing                                                                                                                    2026-11-06 11:09:41         1
+Borrower                                                                                                                         2026-11-06 11:09:41         1
+ChangeRequest                                                                                                                    2026-11-06 11:09:41         1
+ChangeRequestEvent                                                                                                               2026-11-06 11:09:41         1
+CollateralProperty                                                                                                               2026-11-06 11:09:41         1
+ContractualInstalment                                                                                                            2026-11-06 11:09:41         1
+CreditBureauSubmission                                                                                                           2026-11-06 11:09:41         1
+DataQualityCheckResult                                                                                                           2026-11-06 11:09:41         1
+Loan                                                                                                                             2026-11-06 11:09:41         1
+LoanBalanceHistory                                                                                                               2026-11-06 11:09:42         1
+LoanBorrower                                                                                                                     2026-11-06 11:09:42         1
+LoanMarkerHistory                                                                                                                2026-11-06 11:09:42         1
+LoanMarkerType                                                                                                                   2026-11-06 11:09:42         1
+LoanPart                                                                                                                         2026-11-06 11:09:42         1
+LoanPartRateHistory                                                                                                              2026-11-06 11:09:42         1
+LoanParty                                                                                                                        2026-11-06 11:09:42         1
+LoanPartyAddress                                                                                                                 2026-11-06 11:09:42         1
+LoanRestructure                                                                                                                  2026-11-06 11:09:42         1
+LoanStatus                                                                                                                       2026-11-06 11:09:42         1
+LoanStatusHistory                                                                                                                2026-11-06 11:09:42         1
+LoanTransaction                                                                                                                  2026-11-06 11:09:42         1
+LoanTransactionType                                                                                                              2026-11-06 11:09:42         1
+MonthEndBalance                                                                                                                  2026-11-06 11:09:42         1
+PaymentAmountHistory                                                                                                             2026-11-06 11:09:42         1
+PaymentAmountOverride                                                                                                            2026-11-06 11:09:43         1
+PaymentTransferCorrection                                                                                                        2026-11-06 11:09:43         1
+PostalAddress                                                                                                                    2026-11-06 11:09:43         1
+PropertyCharge                                                                                                                   2026-11-06 11:09:43         1
+ReferenceRate                                                                                                                    2026-11-06 11:09:43         1
+ReferenceRateHistory                                                                                                             2026-11-06 11:09:43         1
+RepaymentArrangement                                                                                                             2026-11-06 11:09:43         1
+RepaymentPerformance                                                                                                             2026-11-06 11:09:43         1
+RepaymentSchedule                                                                                                                2026-11-06 11:09:43         1
+
+
+Completion time: 2026-11-30T14:47:18.3862936+00:00

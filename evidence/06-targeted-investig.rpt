@@ -1,0 +1,81 @@
+﻿Source                MatchedReferences    SameLoan             DifferentLoanSameGroup DifferentGroup       GroupUnknown
+--------------------- -------------------- -------------------- ---------------------- -------------------- --------------------
+PaymentAmountOverride 5060                 0                    0                      5060                 0
+LoanRestructure       30000                0                    0                      30000                0
+Warning: Null value is eliminated by an aggregate or other SET operation.
+
+ChangeCategory                                                                   ExecutedRequests     NoManagerApprovalFlag NoFlagButApprovalEvent NoApprovalEvent      NoExecutionEvent
+-------------------------------------------------------------------------------- -------------------- --------------------- ---------------------- -------------------- --------------------
+Applicant Details                                                                933                  8                     0                      8                    0
+ARA History Update                                                               938                  2                     0                      2                    0
+Capitalisation                                                                   940                  2                     0                      2                    0
+Create ARA                                                                       965                  8                     0                      8                    0
+Fixed Interest Rate Update                                                       948                  6                     0                      6                    0
+Loan Allocation                                                                  977                  4                     0                      4                    0
+Moratorium                                                                       917                  3                     0                      3                    0
+Payment Amount Future Date                                                       970                  6                     0                      6                    0
+Payment Amount Update                                                            921                  4                     0                      4                    0
+PIA                                                                              936                  2                     0                      2                    0
+Regulation Code Update                                                           967                  7                     0                      7                    0
+Reverse Transaction                                                              998                  8                     0                      8                    0
+Term Change                                                                      984                  7                     0                      7                    0
+Transfer of Funds                                                                989                  5                     0                      5                    0
+Update Payment Day                                                               981                  7                     0                      7                    0
+Variable Interest Rate Update                                                    970                  5                     0                      5                    0
+Write-off                                                                        955                  7                     0                      7                    0
+Warning: Null value is eliminated by an aggregate or other SET operation.
+
+IsExecuted Requests             ExecutionEvents      NoExecutionEvent     OneExecutionEvent    MultipleExecutionEvents FirstExecutionBeforeFirstApproval
+---------- -------------------- -------------------- -------------------- -------------------- ----------------------- ---------------------------------
+0          3791                 16                   3775                 16                   0                       9
+1          16289                16333                0                    16245                44                      2442
+Warning: Null value is eliminated by an aggregate or other SET operation.
+
+EventCategory                            Events               BeforeRaised
+---------------------------------------- -------------------- --------------------
+Approved                                 17566                0
+Executed                                 16349                60
+Submitted                                20080                0
+Warning: Null value is eliminated by an aggregate or other SET operation.
+
+MismatchRows         GrossAbsoluteDifference                 GrossAbsoluteInterestCorrection
+-------------------- --------------------------------------- ---------------------------------------
+65                   11753.87                                88.70
+
+MismatchRows         GrossAbsoluteDifference
+-------------------- ---------------------------------------
+111                  34886.84
+
+PeriodEndDate NegativeOutstandingRows
+------------- -----------------------
+2026-06-30    23
+2026-07-31    24
+2026-08-31    26
+2026-09-30    27
+
+ReportingMonthEnd NegativeScheduledRows
+----------------- ---------------------
+2025-01-31        7
+2025-02-28        5
+2025-03-31        3
+2025-04-30        2
+2025-05-31        7
+2025-06-30        1
+2025-07-31        2
+2025-08-31        3
+2025-09-30        3
+2025-10-31        3
+2025-11-30        1
+2025-12-31        1
+2026-01-31        5
+2026-02-28        2
+2026-03-31        4
+2026-04-30        4
+2026-05-31        6
+2026-06-30        2
+2026-07-31        5
+2026-08-31        2
+2026-09-30        2
+
+
+Completion time: 2026-11-30T15:02:57.8569807+00:00

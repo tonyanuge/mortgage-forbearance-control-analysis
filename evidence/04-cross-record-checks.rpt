@@ -1,0 +1,30 @@
+﻿TestID Control                                      FlaggedGroups
+------ -------------------------------------------- --------------------
+DB-16  Duplicate non-null change request references 0
+
+TestID Control                     FlaggedGroups
+------ --------------------------- --------------------
+DB-17  Duplicate non-null loan IDs 0
+
+TestID Control                                               FlaggedGroups
+------ ----------------------------------------------------- --------------------
+DB-18  Duplicate loan/month balance rows (grain unconfirmed) 0
+
+TestID Source                Population           MissingReference     NoMatch              Ambiguous            LoanMismatch         UnknownLoan          ApprovalConflict     UnknownParentApproval
+------ --------------------- -------------------- -------------------- -------------------- -------------------- -------------------- -------------------- -------------------- ---------------------
+DB-19  PaymentAmountOverride 5060                 0                    0                    0                    5060                 0                    0                    0
+DB-19  LoanRestructure       30000                0                    0                    0                    30000                0                    0                    0
+Warning: Null value is eliminated by an aggregate or other SET operation.
+
+TestID EventRows            BeforeRaised         UnknownRows
+------ -------------------- -------------------- --------------------
+DB-20  53995                60                   0
+Warning: Null value is eliminated by an aggregate or other SET operation.
+
+TestID ExecutedRequests     NoEvents
+------ -------------------- --------------------
+DB-21  16289                0
+Warning: Null value is eliminated by an aggregate or other SET operation.
+
+
+Completion time: 2026-11-30T14:45:58.5153774+00:00

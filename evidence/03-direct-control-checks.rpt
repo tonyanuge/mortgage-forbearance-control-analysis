@@ -1,0 +1,21 @@
+﻿TestID Control                                            Population           Flagged              UnknownRows
+------ -------------------------------------------------- -------------------- -------------------- --------------------
+DB-01  Executed request without manager approval          16289                91                   0
+DB-02  Approved request missing approver                  17566                0                    0
+DB-03  Missing execution/approval flags                   20080                0                    0
+DB-04  Executed request with missing script reference     16289                0                    0
+DB-05  Executed request missing effective date            16289                0                    0
+DB-06  Events missing attribution or date                 53995                0                    0
+DB-07  Approved payment override missing approver         4598                 0                    0
+DB-08  Approved override missing amount or effective date 4598                 0                    0
+DB-09  Inverted arrangement validity dates                40000                70                   0
+DB-10  Restructure approval flag missing                  30000                0                    0
+DB-11  Transfer to same loan                              8040                 50                   0
+DB-12  Transfer debit/credit absolute values differ       8040                 65                   0
+DB-13  Repayment performance missing amounts              130000               0                    0
+DB-14  Missing month-end financial amounts                260000               0                    0
+DB-15  Instalment amount differs from components          65000                111                  0
+Warning: Null value is eliminated by an aggregate or other SET operation.
+
+
+Completion time: 2026-11-30T14:45:31.2926321+00:00
