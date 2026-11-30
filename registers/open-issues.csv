@@ -1,0 +1,7 @@
+ID,Issue,Owner,Proposed resolution,Status
+OI-001,Mandatory intake information,ASU,"Propose case/loan ID, scope, SFS version/date, borrower evidence and circumstances; exception if law permits",Open; full field list and lawful basis unvalidated
+OI-002,Approval thresholds and authority,Policy,Propose role matrix by arrangement/risk; no invented monetary limits,Open; actual policy required
+OI-003,Material changes,Risk,"Propose change to repayment, term, rate, principal, circumstances, policy/evidence or offer terms triggers review",Open; classify with owner
+OI-004,Authoritative data sources,IT,"Servicing for loan/posted terms, ASU for SFS/assessment, policy registry for rules, governance for version/approval, borrower records for acceptance",Open; source contracts required
+OI-005,Retention period,DPO,Use approved category-specific retention + legal hold; no default legal period assumed,Open; records policy and law required
+OI-006,Performance and availability,IT,"Propose p95 2s reads / 5s assessment, 99.5% monthly availability, RTO 4h/RPO 1h for evaluation only",Open; sizing and target approval required

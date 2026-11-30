@@ -1,0 +1,12 @@
+Source,Target,Transform,Validation,Exception
+Servicing.loan_ref,case.loan_ref,Trim; opaque ref; preserve leading zero,Non-null; unique loan mapping,Reject ambiguous; owner review
+ASU.scope,case.scope,Map governed scope enum,Known PDH/other/unknown,Unknown → manual review
+ASU.sfs_ref,case.sfs_version,Reference only; retain version,Freshness check under applicable rules,Exception review
+Policy.approved_version,decision.policy_version,Immutable version lookup,Exists and applicable at assessment,Hold assessment
+Governance.decision_terms,decision.terms_hash,Canonical JSON hash; minor units,Deterministic canonicalization,Block execution
+Identity.actor,approval.approver_ref,Opaque authenticated role ID,Independent and authorised,Block approval
+ASU.acceptance,acceptance.accepted_version,Link durable evidence to exact offer version,Version equals approved offer,Hold execution
+Governance.command_id,execution.idempotency_key,Stable unique key,Unique by tenant; same payload on retry,409 conflict
+Servicing.result_ref,execution.servicing_ref,Authoritative posting ref,Unique when posted,Reconciliation hold
+Servicing.actual_terms,execution.actual_terms_hash,Canonical field projection,Compare actual and approved,Investigate mismatch
+Event.time,event.occurred_at,Normalize UTC; business dates separate,Valid timestamp and source,Quarantine invalid

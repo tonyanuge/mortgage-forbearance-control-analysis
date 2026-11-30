@@ -1,0 +1,15 @@
+ID,Type,Severity,Description,Owner,Response,Status
+R-01,Risk,Critical,Approval and posted terms diverge,Servicing,Exact version plus field reconciliation,Open
+R-02,Risk,Critical,Blanket SFS gate delays eligible temporary relief,Compliance,Controlled temporary exception; no automatic denial,Open
+R-03,Risk,Critical,Stale policy or incomplete option rationale harms borrower,Policy,Version snapshots and individual merits review,Open
+R-04,Risk,Critical,Duplicate execution after timeout,IT,Idempotency and authoritative result lookup,Open
+R-05,Risk,High,Unauthorised access or excessive retention,DPO,"Role tests, privacy review, approved retention",Open
+R-06,Risk,High,Extra approval steps delay offers,ASU,Monitor turnaround and urgent exception route,Open
+R-07,Risk,High,Incorrect legal calendar or notice content,Compliance,Approved working-day calendar and notices,Open
+R-08,Risk,High,Integration vendor cannot enforce idempotency,IT,Feasibility gate and manual reconciliation fallback,Open
+R-09,Risk,High,Financial model assumes non-cash capacity savings,Finance,Time study; cashability approval,Open
+R-10,Risk,High,Synthetic analysis interpreted as real implementation,BA,Explicit evidence status and limitations,Mitigated by documentation
+A-01,Assumption,High,6000 cases/year illustrative,Finance,Obtain real volume and time study,Unverified
+A-02,Assumption,High,Primary residence only,Compliance,Confirm scope and exceptions,Unverified
+D-01,Dependency,High,Access to servicing data contract and policy owner,IT,Obtain sandbox and data steward,Pending
+D-02,Dependency,High,Business/legal approval of decision authority,Risk,Sign-off before UAT,Pending

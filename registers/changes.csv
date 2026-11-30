@@ -1,0 +1,5 @@
+ID,Request,Impact refs,Impact assessment,Priority,Status
+CR-01,Add offer acceptance gate,TL-FR-024; TC-026/027,Scope: extend TO-BE with borrower event; no code,High,Proposed; not approved
+CR-02,Add idempotent reconciliation,TL-FR-025; TC-028/029/032,"Servicing contract, MI, risk; integration feasibility",High,Proposed; not approved
+CR-03,Permit temporary ARA exception,TL-FR-020; TL-EX-001; TC-019,Prevent inappropriate blanket SFS block; compliance review,Critical,Proposed; not approved
+CR-04,Add appeal/review handoff,TL-FR-021–023; TC-020–022,Operational clocks and data entities; outside implementation,High,Proposed; not approved

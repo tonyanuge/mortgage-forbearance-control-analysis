@@ -1,0 +1,17 @@
+stateDiagram-v2
+  [*] --> Draft
+  Draft --> Assessed: evidence or authorised exception
+  Assessed --> Proposed
+  Proposed --> Approved: independent review
+  Proposed --> Assessed: returned
+  Proposed --> Rejected: reason recorded
+  Approved --> Offered
+  Offered --> Accepted: version matched
+  Offered --> Declined: appeal information
+  Approved --> Assessed: material change / new version
+  Accepted --> Assessed: material change / new version
+  Accepted --> Pending: valid authorisation
+  Pending --> Executed: matching authoritative result
+  Pending --> Hold: failed / unknown / mismatch
+  Hold --> Executed: reconciled result
+  Executed --> ReviewDue: schedule or trigger

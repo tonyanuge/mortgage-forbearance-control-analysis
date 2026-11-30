@@ -1,0 +1,31 @@
+Knowledge area,Task,Evidence,Evidence status
+Planning and Monitoring,Plan business analysis approach,E04 stage gates,Portfolio evidence
+Planning and Monitoring,Plan stakeholder engagement,E06 and Stakeholders,Portfolio evidence
+Planning and Monitoring,Plan business analysis governance,E04 and RACI,Portfolio evidence
+Planning and Monitoring,Plan business analysis information management,E09 versioned registers,Portfolio evidence
+Planning and Monitoring,Identify business analysis performance improvements,E04 BA metrics,Portfolio evidence
+Elicitation and Collaboration,Prepare for elicitation,E06 interview guide,Portfolio evidence
+Elicitation and Collaboration,Conduct elicitation,Desk research only; interviews pending,Proposed / retrospective; actual stakeholder or production execution not claimed
+Elicitation and Collaboration,Confirm elicitation results,E06 findings; stakeholder confirmation pending,Proposed / retrospective; actual stakeholder or production execution not claimed
+Elicitation and Collaboration,Communicate business analysis information,README and registers,Portfolio evidence
+Elicitation and Collaboration,Manage stakeholder collaboration,E06 engagement plan; not enacted,Proposed / retrospective; actual stakeholder or production execution not claimed
+Requirements Life Cycle Management,Trace requirements,Traceability register,Portfolio evidence
+Requirements Life Cycle Management,Maintain requirements,E09 baseline rules,Portfolio evidence
+Requirements Life Cycle Management,Prioritize requirements,E09 MoSCoW,Portfolio evidence
+Requirements Life Cycle Management,Assess requirements changes,Changes register,Portfolio evidence
+Requirements Life Cycle Management,Approve requirements,Approval plan; actual approval pending,Proposed / retrospective; actual stakeholder or production execution not claimed
+Strategy Analysis,Analyze current state,E07 and original AS-IS,Portfolio evidence
+Strategy Analysis,Define future state,E07 and original TO-BE,Portfolio evidence
+Strategy Analysis,Assess risks,RAID,Portfolio evidence
+Strategy Analysis,Define change strategy,E05 and E12,Portfolio evidence
+Requirements Analysis and Design Definition,Specify and model requirements,"E09, original E02, models",Portfolio evidence
+Requirements Analysis and Design Definition,Verify requirements,Traceability and UAT design,Portfolio evidence
+Requirements Analysis and Design Definition,Validate requirements,E05/E06; stakeholder validation pending,Proposed / retrospective; actual stakeholder or production execution not claimed
+Requirements Analysis and Design Definition,Define requirements architecture,Data and integration E10,Portfolio evidence
+Requirements Analysis and Design Definition,Define design options,Five-option appraisal,Portfolio evidence
+Requirements Analysis and Design Definition,Analyze potential value and recommend solution,E05 and financial model,Portfolio evidence
+Solution Evaluation,Measure solution performance,SQL fixture executed; live KPIs pending,Proposed / retrospective; actual stakeholder or production execution not claimed
+Solution Evaluation,Analyze performance measures,SQL results and E12 baseline plan,Proposed / retrospective; actual stakeholder or production execution not claimed
+Solution Evaluation,Assess solution limitations,E13 limitations; no deployed solution,Portfolio evidence
+Solution Evaluation,Assess enterprise limitations,RAID/E12 readiness,Portfolio evidence
+Solution Evaluation,Recommend actions to increase solution value,E05 and E12 recommendations,Portfolio evidence

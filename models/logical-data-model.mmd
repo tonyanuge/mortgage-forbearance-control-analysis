@@ -1,0 +1,21 @@
+erDiagram
+  CASE ||--o{ DECISION : contains
+  DECISION ||--o| APPROVAL : reviewed_by
+  DECISION ||--o| OFFER : communicated_as
+  OFFER ||--o| ACCEPTANCE : accepted_as
+  DECISION ||--o{ EXECUTION : commands
+  CASE ||--o{ EVENT : records
+  CASE ||--o{ REVIEW : schedules
+  CASE ||--o{ APPEAL : receives
+  CASE { string case_id PK
+    string loan_ref
+    string scope
+    string sfs_version }
+  DECISION { string case_id FK
+    int version PK
+    string policy_version
+    string terms_hash }
+  EXECUTION { string execution_id PK
+    string idempotency_key UK
+    string servicing_ref
+    string status }

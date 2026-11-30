@@ -1,0 +1,14 @@
+# TL-E10 | Logical data model, source mapping and interface contract
+
+> Retrospective, self-directed portfolio analysis | 30 November 2026 | Proposed design, synthetic evidence only
+
+## Data ownership and entities
+A case is a process instance, a loan is the servicing account, a decision version is a frozen assessment snapshot. A case may have multiple versions; each version may have an approval and offer, with acceptance bound to that exact version. Execution requests have unique idempotency keys and return authoritative servicing result references. An event log records material changes, timestamps and actors. SFS documents remain in controlled records storage; only necessary references are copied. The SQL fixture is a simplified control-analysis projection, not the production data model.
+
+See `models/logical-data-model.mmd`, `registers/data-dictionary.csv`, `registers/source-target-map.csv` and `models/execution-contract.json`. System-of-record assumptions are proposed, not verified against a real platform. Use integer minor units for monetary values and ISO dates/UTC timestamps in contracts; no float. Store business calendar in governed configuration. Unique keys, foreign keys, explicit NULL semantics and reconciliation of counts/terms are mandatory design considerations. No actual personal fields, real account IDs or credentials in the fixture.
+
+## Execution interface (proposal)
+POST `/v1/executions` accepts authenticated tenant-scoped command, correlation ID and idempotency key. Validate role, current approved decision hash, approval validity, accepted offer version, token expiry and non-use, material changes and policy gate. Persist command atomically; forward to servicing with same idempotency key. Return 202 pending; retrieve authoritative result by GET `/v1/executions/{execution_id}`. 400 invalid input, 403 unauthorised, 409 stale/version/key conflict, 422 business control failure, 503 dependency unavailable. Never treat an HTTP status alone as posting evidence. A timeout is uncertain: query servicing status before retry, reconcile fields, create manual investigation if unknown. Replays with identical key and payload return existing status; different payload with same key is rejected. Final completion requires matching loan, version, terms hash and actual result reference.
+
+## Data migration and reconciliation
+No actual migration performed. For hypothetical implementation: inventory source fields, profile nulls/duplicates, agree mappings, freeze cutover watermark, dry-run, reconcile counts and approved versions, investigate exceptions, retain source references, stage migration of open cases only with owner-approved strategy, and preserve rollback. Never auto-execute historical approvals without revalidation. Use synthetic SQL to demonstrate logic; do not infer actual failure rates.

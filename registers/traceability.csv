@@ -1,0 +1,61 @@
+Requirement,Summary,Story ref,Test IDs,Design coverage,Execution,Note
+TL-BR-001,Consistent controlled process,Original workbook / cross-cutting,TC-042; TC-001; TC-002; TC-016,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-BR-002,"Demonstrate evidence, criteria and approvals",Original workbook / cross-cutting,TC-010; TC-016; TC-017,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-BR-003,Authorised approvals,Original workbook / cross-cutting,TC-003; TC-023; TC-033,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-BR-004,Traceable intake to implementation,Original workbook / cross-cutting,TC-010; TC-032,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-BR-005,Reduce avoidable rework,Original workbook / cross-cutting,TC-042,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-BR-006,Reliable management information,Original workbook / cross-cutting,TC-024,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-001,Create case,SCRUM-1,TC-001; TC-014,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-002,Capture mandatory intake,SCRUM-1,TC-001; TC-015,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-003,Block incomplete evidence unless approved exception,SCRUM-2,TC-002; TC-015,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-004,Evaluate policy,SCRUM-3,TC-016,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-005,Record policy version and rule results,SCRUM-3,TC-016; TC-041,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-006,Record outcome and rationale,SCRUM-3,TC-011; TC-017,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-007,Route to authorised approver,SCRUM-4,TC-003; TC-023,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-008,Prevent self approval,SCRUM-4,TC-003,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-009,Approve/reject/return with reason,SCRUM-5,TC-012; TC-030,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-010,Record approved version,SCRUM-5/6,TC-013; TC-026,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-011,Block mismatched version,SCRUM-6,TC-004; TC-005; TC-025; TC-026,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-012,Record execution result,SCRUM-6,TC-005; TC-009; TC-028; TC-032,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-013,Audit material events,SCRUM-1/8,TC-010; TC-031,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-014,Review full history,SCRUM-8,TC-010; TC-033,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-015,Management reporting,SCRUM-7,TC-024,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-001,Mandatory evidence or authorised exception,Original workbook / cross-cutting,TC-002; TC-019,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-002,Record policy version,Original workbook / cross-cutting,TC-016,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-003,Require rationale,Original workbook / cross-cutting,TC-011,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-004,Escalate to authorised approver,Original workbook / cross-cutting,TC-007; TC-023,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-005,No self approval,Original workbook / cross-cutting,TC-003,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-006,Exact approved execution version,Original workbook / cross-cutting,TC-004; TC-005,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-007,Material change invalidates approval,Original workbook / cross-cutting,TC-006; TC-026,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-008,New version for final decision changes,Original workbook / cross-cutting,TC-013,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-009,Link execution result,Original workbook / cross-cutting,TC-028; TC-032,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-RULE-010,"Record actor, timestamp, action",Original workbook / cross-cutting,TC-031,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-EX-001,Missing data exception with reason and policy permission,Original workbook / cross-cutting,TC-019,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-EX-002,Policy exception evidence and approval,Original workbook / cross-cutting,TC-007,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-EX-003,Returned case controlled re-entry,Original workbook / cross-cutting,TC-030,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-EX-004,Material change reassessment,Original workbook / cross-cutting,TC-006; TC-013,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-EX-005,Failed execution not complete,Original workbook / cross-cutting,TC-009; TC-029,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-EX-006,Expired or reused authorisation blocked,Original workbook / cross-cutting,TC-008; TC-025; TC-029,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-001,Role-based permissions,Original workbook / cross-cutting,TC-033,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-002,Protect data in transit and at rest,Original workbook / cross-cutting,TC-034,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-003,Tenant/business-unit isolation,Original workbook / cross-cutting,TC-035,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-004,Protect evidence from alteration,Original workbook / cross-cutting,TC-031,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-005,Attributable event timestamps,Original workbook / cross-cutting,TC-010; TC-031,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-006,Reconstruct decision path,Original workbook / cross-cutting,TC-010,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-007,Clear validation/error messages,Original workbook / cross-cutting,TC-036,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-008,Usable desktop pages,Original workbook / cross-cutting,TC-037,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-009,Agreed response time,Original workbook / cross-cutting,TC-038,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-010,Approved retention schedule,Original workbook / cross-cutting,TC-039,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-011,Logging and monitoring,Original workbook / cross-cutting,TC-040,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-NFR-012,Version-controlled policy changes,Original workbook / cross-cutting,TC-041,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-016,Classify primary-residence scope and assign to ASU or route out of scope,P-01,TC-014,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-017,"Record SFS receipt/version, assistance, advice, copy delivery and freshness assessment",P-01,TC-015,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-018,"Record individual circumstances and all ARA options considered, reasons and policy versions",P-02,TC-016; TC-017,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-019,"Generate version-linked durable offer and content checklist, advice and tracker protection review",P-03,TC-018; TC-027,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-020,"Handle limited temporary ARA with reason, term and follow-up when lawful",P-03,TC-019,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-021,"Record refusal/decline communications, applicable deadlines and appeal information",P-04,TC-020,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-022,"Schedule and track ARA review, borrower request and non-adherence triggers",P-04,TC-021,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-023,"Capture appeal referral, clocks, outcomes and periodic pattern analysis",P-04,TC-022,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-024,Bind borrower acceptance to exact offer version before agreed ARA execution,P-05,TC-026; TC-027,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-025,"Use idempotent servicing command and reconcile actual terms, amount and reference",P-05,TC-028; TC-029; TC-032; TC-040,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only
+TL-FR-026,"Provide MI with defined denominator, exception ageing and drilldown",P-06,TC-024,Proposed coverage,Not Run,Original exact story/rule links retained in existing workbook; extension only

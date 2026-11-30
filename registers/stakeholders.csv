@@ -1,0 +1,11 @@
+ID,Role,Influence,Interest,Need,Engagement,Status
+S-01,Borrower / representative,High,High,Understand options and consequences; preserve dignity and appeal access,Accessible interviews / user research; opt-in,Not conducted
+S-02,ASU case operator,High,High,"Clear intake, rules and exception handling",Interview + workflow playback,Not conducted
+S-03,ASU approver,High,High,Independent authority and exact decision version,Authority workshop,Not conducted
+S-04,Servicing operations,High,High,"Safe posting, retry, reconciliation",Integration walkthrough,Not conducted
+S-05,Risk and compliance,High,High,Consumer protection and control evidence,Regulatory review,Not conducted
+S-06,Policy owner,High,High,Versioned rules and change approval,Policy walkthrough,Not conducted
+S-07,IT / security / DPO,High,High,"Feasible, resilient and privacy-preserving design",Technical review and DPIA screening,Not conducted
+S-08,Audit/QA,Medium,High,Reconstructable evidence and measurable controls,Sample audit and UAT design,Not conducted
+S-09,Finance/sponsor,High,High,Justified investment and measurable value,Cost model review,Not conducted
+S-10,Appeals board,Medium,High,Independent appeal and clock controls,Appeals pathway review,Not conducted

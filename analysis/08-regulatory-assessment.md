@@ -1,0 +1,15 @@
+# TL-E08 | Regulatory and control assessment
+
+> Retrospective, self-directed portfolio analysis | 30 November 2026 | Proposed design, synthetic evidence only
+
+## Applicable baseline
+The [Consumer Protection Code 2025](https://www.centralbank.ie/regulation/consumer-protection/consumer-protection-code) took effect on 24 March 2026. Former CCMA requirements were consolidated in [Part 3, Chapter 9](https://www.centralbank.ie/regulation/consumer-protection/consumer-protection-code/section-48-regulations/part-3-consumer-banking--credit--arrears-and-certain-other-financial-arrangements); Chapter 10 covers other personal consumer arrears and is out of this scope. Scope and exemptions must be validated on a real case. The [CBI guidance page](https://edit.centralbank.ie/regulation/consumer-protection/consumer-protection-code/guidance-on-consumer-protection-code-2025) records an August 2026 update to ARA suitability expectations; detailed PDF guidance has not been independently reviewed here. This is a scoped BA mapping, not a complete legal compliance opinion.
+
+## Control coverage
+See `registers/regulatory-controls.csv` for specific provisions, owner, requirement/test linkage and evidence. Regulatory duties are separated from internal control designs: exact-version binding and single-use authorisation are design choices, not claims that Chapter 9 mandates those mechanisms. Distinguish offered vs agreed ARA and operational approval vs borrower acceptance. Regulation 254 permits limited temporary arrangements under conditions; a blanket SFS block would conflict with that path. Reg 253 rationale must reflect individual circumstances and all considered options. Include copy delivery and durable communication evidence, not simply record a decision. Refusals/declines, review and appeals are designed handoffs; no legal escalation, insolvency or repossession logic automated.
+
+## Privacy and data protection
+[GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) supports minimisation and appropriate safeguards; retention must be assessed against relevant legal and business obligations and approved by records owner, not invented. Treat financial circumstances as confidential; least privilege, encryption, immutable audit evidence with controlled deletion under lawful policy, legal hold and purpose limitation. Screen for DPIA necessity and obtain legal basis; no personal data in demonstration. Consent is not presumed to be the correct legal basis. No AI-based creditworthiness decision is assumed; if an AI component is proposed, perform separate applicability/risk review before use.
+
+## Acceptance and limitations
+Compliance must confirm full chapter coverage, other applicable rules, operational calendar, communications wording and exception rights. Mapping is based on official HTML text reviewed 30 Nov 2026; no certification or regulator approval. The workbook is a proposal, not evidence that the lender complies. Review rules on legal/policy change; freeze applied version for each decision, never retroactively overwrite historical rationale.

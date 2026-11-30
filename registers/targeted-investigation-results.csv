@@ -1,0 +1,14 @@
+﻿Investigation ID,Query,Check,Population,Flagged,Outcome,Interpretation,Requirement IDs,Evidence,Executed at
+INV-01a,Q1,Override matched references in different groups,5060,5060,Exception,"No same loan, same group or unknown group among matched references",TL-FR-025; TL-BR-003,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-01b,Q1,Restructure matched references in different groups,30000,30000,Exception,"No same loan, same group or unknown group among matched references",TL-FR-025; TL-BR-003,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-02,Q2,Executed requests with no approval event,16289,91,Exception,91 no manager approval flag; zero missing-flag cases with approval event,TL-BR-003; TL-FR-007,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-03a,Q3,Executed requests with no execution event,16289,0,No exception observed,"Event presence only, not a financial posting",TL-FR-012,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-03b,Q3,Executed requests with multiple execution events,16289,44,Exception,"16,333 execution events across 16,289 executed requests",TL-EX-006; TL-FR-013,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-03c,Q3,Unexecuted requests with an execution event,3791,16,Exception,16 single-event requests; no multiple events,TL-FR-012; TL-FR-013,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-03d,Q3,Executed requests with execution before first approval,16289,2442,Exception,Date-level comparison; no timestamp-level sequencing,TL-FR-007; TL-FR-011,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-03e,Q3,Unexecuted requests with execution before first approval,3791,9,Exception,Overlaps INV-03c,TL-FR-007; TL-FR-012,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-04,Q4,Executed events before request raised,16349,60,Exception,Submitted 0/20080; Approved 0/17566,TL-FR-013; TL-NFR-005,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-05a,Q5,Transfer absolute debit/credit difference,8040,65,Exception,Gross absolute difference 11753.87; absolute interest correction 88.70; not loss,TL-FR-025; TL-RULE-009,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-05b,Q5,Instalment component difference over 0.01,65000,111,Exception,Gross absolute difference 34886.84; not loss,TL-FR-025; TL-FR-015,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-06a,Q6,Negative outstanding balance,260000,100,Exception,"Four months: 23,24,26,27; interpretation pending",TL-FR-015; TL-BR-006,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00
+INV-06b,Q6,Negative scheduled repayments,130000,70,Exception,21 months; interpretation pending,TL-FR-015; TL-BR-006,06-targeted-investig.rpt,2026-11-30 15:02:57 +00:00

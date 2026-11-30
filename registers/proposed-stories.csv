@@ -1,0 +1,7 @@
+ID,As a,I want,So that,Requirements,Acceptance tests
+P-01,ASU operator,capture scope and SFS evidence,ensure a complete appropriate assessment,TL-FR-016; TL-FR-017,TC-014; TC-015
+P-02,ASU assessor,record considered options and reasons,explain appropriate outcomes,TL-FR-018,TC-016; TC-017
+P-03,ASU operator,issue durable offer and handle limited-period exceptions,preserve consumer protections,TL-FR-019; TL-FR-020,TC-018; TC-019
+P-04,ASU/appeals operator,"track refusals, declines, reviews and appeals",ensure time-bound follow-up,TL-FR-021; TL-FR-022; TL-FR-023,TC-020; TC-021; TC-022
+P-05,servicing operator,bind acceptance and reconcile exact posted terms,avoid stale or duplicate changes,TL-FR-024; TL-FR-025,TC-026–032
+P-06,operations lead,view reconciled MI and exceptions,identify control deterioration,TL-FR-026; TL-FR-015,TC-024

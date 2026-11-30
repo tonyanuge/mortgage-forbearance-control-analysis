@@ -1,0 +1,22 @@
+﻿Test ID,Control,Requirements,Related proposed UAT,Source,Status,Interpretation
+DB-01,Executed request without manager approval,TL-FR-007; TL-FR-008; TL-RULE-004,TC-003; TC-023,dbo.ChangeRequest,Not Run,Exception candidate; validate whether all change categories require approval.
+DB-02,Approved request missing approver,TL-BR-003; TL-NFR-005,TC-010; TC-023,dbo.ChangeRequest,Not Run,Approval flag without attributable approver.
+DB-03,Missing execution/approval flags,TL-FR-012; TL-FR-013,TC-009; TC-010,dbo.ChangeRequest,Not Run,Incomplete state fields; confirm null semantics.
+DB-04,Executed request with missing script reference,TL-FR-012; TL-RULE-009,TC-032,dbo.ChangeRequest,Not Run,Candidate linkage gap; script reference may be optional for manual changes.
+DB-05,Executed request missing effective date,TL-FR-012; TL-RULE-009,TC-032,dbo.ChangeRequest,Not Run,Missing effective date; not proof execution failed.
+DB-06,Events missing attribution or date,TL-FR-013; TL-RULE-010; TL-NFR-005,TC-010,dbo.ChangeRequestEvent,Not Run,Incomplete event evidence; confirm material event scope.
+DB-07,Approved payment override missing approver,TL-BR-003; TL-FR-013,TC-010; TC-023,dbo.PaymentAmountOverride,Not Run,Approved override lacks named approver.
+DB-08,Approved override missing amount or effective date,TL-FR-025; TL-RULE-009,TC-028; TC-032,dbo.PaymentAmountOverride,Not Run,Cannot reconcile expected repayment terms.
+DB-09,Inverted arrangement validity dates,TL-FR-022; TL-FR-025,TC-021; TC-028,dbo.RepaymentArrangement,Not Run,End before start; null end may be legitimate open-ended arrangement.
+DB-10,Restructure approval flag missing,TL-BR-003; TL-FR-012,TC-023; TC-032,dbo.LoanRestructure,Not Run,Unknown approval state; status meaning must be confirmed.
+DB-11,Transfer to same loan,TL-FR-025; TL-RULE-009,TC-028,dbo.PaymentTransferCorrection,Not Run,Candidate exception; confirm correction policy.
+DB-12,Transfer debit/credit absolute values differ,TL-FR-025; TL-RULE-009,TC-028,dbo.PaymentTransferCorrection,Not Run,Diagnostic principal symmetry only; interest corrections and sign conventions require owner confirmation.
+DB-13,Repayment performance missing amounts,TL-FR-015; TL-BR-006,TC-024,dbo.RepaymentPerformance,Not Run,No reliable shortfall calculation for missing amounts.
+DB-14,Missing month-end financial amounts,TL-FR-015; TL-BR-006,TC-024,dbo.MonthEndBalance,Not Run,Cannot include incomplete row in reconciled financial totals.
+DB-15,Instalment amount differs from components,TL-FR-025; TL-FR-015,TC-028; TC-024,dbo.ContractualInstalment,Not Run,Candidate reconciliation; validate fees and allocation rules.
+DB-16,Duplicate change references,TL-FR-013,TC-010,dbo.ChangeRequest,Not Run,Candidate uniqueness only
+DB-17,Duplicate loan IDs,TL-FR-002,TC-001,dbo.Loan,Not Run,Candidate uniqueness only
+DB-18,Loan/month grain,TL-FR-015,TC-024,dbo.MonthEndBalance,Not Run,Confirm grain before interpreting duplicates
+DB-19,"Reference, loan and approval consistency",TL-FR-025; TL-BR-003,TC-028; TC-032,dbo.ChangeRequest; dbo.LoanRestructure; dbo.PaymentAmountOverride,Not Run,Aggregate linkage only; compare expected/actual terms separately
+DB-20,Event chronology,TL-FR-013; TL-NFR-005,TC-010,dbo.ChangeRequest; dbo.ChangeRequestEvent,Not Run,Dates have day precision only
+DB-21,Executed request event existence,TL-FR-012; TL-FR-013,TC-010; TC-032,dbo.ChangeRequest; dbo.ChangeRequestEvent,Not Run,Does not identify execution-specific event

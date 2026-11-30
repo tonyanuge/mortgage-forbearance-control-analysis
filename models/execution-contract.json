@@ -1,0 +1,67 @@
+{
+  "title": "Proposed execution request (not implemented)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "loan_ref",
+    "decision_version",
+    "approved_terms_hash",
+    "acceptance_ref",
+    "idempotency_key",
+    "authorisation_ref",
+    "correlation_id",
+    "terms"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "loan_ref": {
+      "type": "string"
+    },
+    "decision_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "approved_terms_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "acceptance_ref": {
+      "type": "string"
+    },
+    "idempotency_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authorisation_ref": {
+      "type": "string"
+    },
+    "correlation_id": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "object",
+      "required": [
+        "repayment_minor",
+        "currency",
+        "term_months"
+      ],
+      "properties": {
+        "repayment_minor": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "currency": {
+          "const": "EUR"
+        },
+        "term_months": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

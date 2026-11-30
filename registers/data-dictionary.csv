@@ -1,0 +1,25 @@
+Entity,Field,Type,Key / constraint,Proposed source,Definition,Required
+case,case_id,TEXT,PK,Governance,Synthetic case identifier,Required
+case,loan_ref,TEXT,FK logical,Servicing,Opaque loan reference,Required
+case,scope,TEXT,enum,ASU,PDH/other/unknown,Required
+case,sfs_version,TEXT,ref,ASU records,SFS document reference/version,Conditional
+decision,case_id,TEXT,FK,Governance,Parent case,Required
+decision,version,INTEGER,composite PK,Governance,Monotonic version,Required
+decision,policy_version,TEXT,ref,Policy registry,Applied policy version,Required
+decision,terms_hash,TEXT,digest,Governance,Canonical approved terms digest,Required
+decision,rationale_ref,TEXT,ref,ASU records,Option rationale reference,Required
+approval,version,INTEGER,FK,Governance,Exact reviewed version,Required
+approval,approver_ref,TEXT,ref,Identity,Independent authorised role,Required
+approval,approved_at,TIMESTAMP,UTC,Governance,Approval timestamp,Required
+offer,offer_version,INTEGER,FK,ASU records,Durable offer bound to version,Required for offer
+acceptance,accepted_version,INTEGER,FK,ASU records,Accepted exact offer,Required for normal agreed ARA
+execution,idempotency_key,TEXT,unique,Governance,Stable command key,Required
+execution,execution_version,INTEGER,FK,Governance,Requested version,Required
+execution,servicing_ref,TEXT,unique if posted,Servicing,Authoritative result reference,Conditional
+execution,actual_terms_hash,TEXT,digest,Servicing,Actual applied terms digest,Conditional
+execution,status,TEXT,enum,Servicing / governance,Pending/success/failed/unknown/reconciled,Required
+event,event_id,TEXT,PK,Governance,Unique event ID,Required
+event,occurred_at,TIMESTAMP,UTC,Originating system,Event time,Required
+event,actor_ref,TEXT,ref,Identity,Human/service actor,Required
+review,due_date,DATE,date,ASU,Applicable review date,Conditional
+appeal,received_at,TIMESTAMP,UTC,Appeals,Appeal start,Conditional

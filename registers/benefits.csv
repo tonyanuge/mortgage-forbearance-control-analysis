@@ -1,0 +1,11 @@
+ID,KPI,Definition,Source,Proposed target,Actual baseline,Owner,Frequency
+K-01,Exact execution rate,Matched successful executions / all successful executions,Servicing event join,100%,Unknown,Servicing,Daily
+K-02,Unauthorised execution count,Successful executions without valid approval/acceptance/authorisation,Control SQL,0,Unknown,Risk,Daily
+K-03,First-pass completeness,Complete intake on first submission / submitted cases,Case events,≥95% proposed,Unknown,ASU,Weekly
+K-04,Median rework time,Median minutes of avoidable rework per case,Time study,20% reduction proposed,Unknown,ASU,Monthly
+K-05,Audit reconstruction completeness,Sampled cases with required evidence / sampled cases,Audit sample,100% proposed,Unknown,Audit,Monthly
+K-06,Offer turnaround,Median and p95 from complete SFS to offer/decision,Case events,No deterioration; target TBD,Unknown,ASU,Weekly
+K-07,ARA review timeliness,Reviews completed by applicable due date / due reviews,Review register,100%,Unknown,ASU,Weekly
+K-08,Appeal clock compliance,Appeals meeting applicable deadlines / eligible appeals,Appeals log,100%,Unknown,Appeals,Monthly
+K-09,Borrower outcome guardrail,"Repeat difficulty, complaints, and appeal outcomes by lawful cohorts",Servicing/complaints,No adverse change; investigate,Unknown,Compliance,Monthly
+K-10,Actual cashable value,"Approved cash reductions, not capacity hours",Finance ledger,TBD,Unknown,Finance,Quarterly

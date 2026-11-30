@@ -1,0 +1,8 @@
+Activity,Accountable,Responsible,Consulted,Informed
+Scope and charter,Sponsor,BA,ASU; Compliance,IT; Audit
+Business case,Sponsor,BA; Finance,ASU; IT; Compliance,Audit
+Policy / rules,Policy owner,ASU; BA,Compliance; Risk,Servicing
+Design and integration,IT owner,IT; BA,Servicing; Security; DPO,Sponsor
+UAT approval,ASU owner,QA; ASU,Compliance; IT; Audit,Sponsor
+Execution reconciliation,Servicing owner,Servicing,ASU; IT,Risk
+Benefits review,Sponsor,Finance; ASU,Risk; Audit,IT

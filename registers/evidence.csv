@@ -1,0 +1,13 @@
+ID,Source,URL / path,Use / limitation,Evidence type
+SRC-01,Original repository README,https://github.com/tonyanuge/mortgage-forbearance-control-analysis/blob/main/README.md,Scope and existing deliverables; reviewed,Repository evidence
+SRC-02,Original test workbook,https://github.com/tonyanuge/mortgage-forbearance-control-analysis/blob/main/testing/mortgage-forbearance-test-scenarios.xlsx,"49 original IDs, 13 tests, partial coverage and six open issues; extracted previously",Repository evidence
+SRC-03,Original analysis PDFs,https://github.com/tonyanuge/mortgage-forbearance-control-analysis/blob/main/analysis/,Present in file tree; contents not independently extracted,Limitation
+SRC-04,Original Jira workbook,https://github.com/tonyanuge/mortgage-forbearance-control-analysis/blob/main/jira/jira-mortgage-forbearance-user-stories.xlsx,Present; details not fully parsed,Limitation
+SRC-05,CBI Consumer Protection Code,https://www.centralbank.ie/regulation/consumer-protection/consumer-protection-code,Effective 24 March 2026,Official
+SRC-06,CBI Part 3 Chapter 9,https://www.centralbank.ie/regulation/consumer-protection/consumer-protection-code/section-48-regulations/part-3-consumer-banking--credit--arrears-and-certain-other-financial-arrangements,"Current scope and provisions 220, 234, 236, 239–240, 251–259",Official
+SRC-07,CBI ARA guidance landing page,https://edit.centralbank.ie/regulation/consumer-protection/consumer-protection-code/guidance-on-consumer-protection-code-2025,August 2026 update noted; PDF detail not reviewed,Official / partial
+SRC-08,CBI mortgage arrears statistics,https://www.centralbank.ie/statistics/data-and-analysis/credit-and-banking-statistics/mortgage-arrears,Q2 2026 sector context,Official
+SRC-09,GDPR,https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/,"Articles 5, 25, 32 privacy/security principles",Official
+SRC-10,IIBA Business Analysis Standard,https://www.iiba.org/knowledgehub/business-analysis-standard/4-tasks-and-knowledge-areas/introducing-business-analysis-tasks,"30 tasks, six knowledge areas",Professional standard
+SRC-11,Financial assumptions,Analyst assumptions; no external quote,All scenario model inputs illustrative,Assumption
+SRC-12,SQL fixture,sql/results/run-summary.json,Reproducible executed detection analysis,Synthetic executed

@@ -1,0 +1,7 @@
+ID,Decision,Reason,Status,Owner
+DEC-01,Scope PDH arrears/pre-arrears only,Chapter 9 scope; avoid false generalisation,Proposed; compliance validate,Compliance
+DEC-02,No preselected technology,Five alternatives; assess existing capabilities first,Proposed; sponsor not approved,Sponsor
+DEC-03,Preserve original IDs,Avoid invalidating Jira and test references,Applied to portfolio,BA
+DEC-04,No real UAT claim,No implemented solution in repository,Applied to portfolio,BA
+DEC-05,Separate borrower acceptance from internal approval,Protect execution integrity,Proposed,ASU
+DEC-06,Use SQL fixture for control evidence,"Reproducible analysis, not application implementation",Applied to portfolio,BA

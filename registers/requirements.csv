@@ -1,0 +1,61 @@
+ID,Type,Summary,Origin,Source / rationale,Status
+TL-BR-001,BR,Consistent controlled process,Existing,Retained; see original workbook,Draft / not approved
+TL-BR-002,BR,"Demonstrate evidence, criteria and approvals",Existing,Retained; see original workbook,Draft / not approved
+TL-BR-003,BR,Authorised approvals,Existing,Retained; see original workbook,Draft / not approved
+TL-BR-004,BR,Traceable intake to implementation,Existing,Retained; see original workbook,Draft / not approved
+TL-BR-005,BR,Reduce avoidable rework,Existing,Retained; see original workbook,Draft / not approved
+TL-BR-006,BR,Reliable management information,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-001,FR,Create case,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-002,FR,Capture mandatory intake,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-003,FR,Block incomplete evidence unless approved exception,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-004,FR,Evaluate policy,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-005,FR,Record policy version and rule results,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-006,FR,Record outcome and rationale,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-007,FR,Route to authorised approver,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-008,FR,Prevent self approval,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-009,FR,Approve/reject/return with reason,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-010,FR,Record approved version,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-011,FR,Block mismatched version,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-012,FR,Record execution result,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-013,FR,Audit material events,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-014,FR,Review full history,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-015,FR,Management reporting,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-001,RULE,Mandatory evidence or authorised exception,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-002,RULE,Record policy version,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-003,RULE,Require rationale,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-004,RULE,Escalate to authorised approver,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-005,RULE,No self approval,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-006,RULE,Exact approved execution version,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-007,RULE,Material change invalidates approval,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-008,RULE,New version for final decision changes,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-009,RULE,Link execution result,Existing,Retained; see original workbook,Draft / not approved
+TL-RULE-010,RULE,"Record actor, timestamp, action",Existing,Retained; see original workbook,Draft / not approved
+TL-EX-001,EX,Missing data exception with reason and policy permission,Existing,Retained; see original workbook,Draft / not approved
+TL-EX-002,EX,Policy exception evidence and approval,Existing,Retained; see original workbook,Draft / not approved
+TL-EX-003,EX,Returned case controlled re-entry,Existing,Retained; see original workbook,Draft / not approved
+TL-EX-004,EX,Material change reassessment,Existing,Retained; see original workbook,Draft / not approved
+TL-EX-005,EX,Failed execution not complete,Existing,Retained; see original workbook,Draft / not approved
+TL-EX-006,EX,Expired or reused authorisation blocked,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-001,NFR,Role-based permissions,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-002,NFR,Protect data in transit and at rest,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-003,NFR,Tenant/business-unit isolation,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-004,NFR,Protect evidence from alteration,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-005,NFR,Attributable event timestamps,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-006,NFR,Reconstruct decision path,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-007,NFR,Clear validation/error messages,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-008,NFR,Usable desktop pages,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-009,NFR,Agreed response time,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-010,NFR,Approved retention schedule,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-011,NFR,Logging and monitoring,Existing,Retained; see original workbook,Draft / not approved
+TL-NFR-012,NFR,Version-controlled policy changes,Existing,Retained; see original workbook,Draft / not approved
+TL-FR-016,FR,Classify primary-residence scope and assign to ASU or route out of scope,Extension,REG-01; REG-02 | Scope uncertain routes to manual assessment; no automated rejection,Proposed Must / not approved
+TL-FR-017,FR,"Record SFS receipt/version, assistance, advice, copy delivery and freshness assessment",Extension,"REG-02; REG-03 | Missing or stale SFS triggers review, not automatic denial",Proposed Must / not approved
+TL-FR-018,FR,"Record individual circumstances and all ARA options considered, reasons and policy versions",Extension,REG-04; REG-05; REG-12 | Store offered and not-offered rationale; delivery of required copy,Proposed Must / not approved
+TL-FR-019,FR,"Generate version-linked durable offer and content checklist, advice and tracker protection review",Extension,REG-06 | Complete content and authorised review required,Proposed Must / not approved
+TL-FR-020,FR,"Handle limited temporary ARA with reason, term and follow-up when lawful",Extension,REG-07 | Authorised exception with expiry; no blanket evidence block,Proposed Must / not approved
+TL-FR-021,FR,"Record refusal/decline communications, applicable deadlines and appeal information",Extension,REG-08 | Refusal notice clock; declined offer handoff,Proposed Must / not approved
+TL-FR-022,FR,"Schedule and track ARA review, borrower request and non-adherence triggers",Extension,REG-09 | Flag upcoming or overdue review to ASU,Proposed Must / not approved
+TL-FR-023,FR,"Capture appeal referral, clocks, outcomes and periodic pattern analysis",Extension,REG-10 | Independent appeals workflow owned by appeals team,Proposed Must / not approved
+TL-FR-024,FR,Bind borrower acceptance to exact offer version before agreed ARA execution,Extension,"G-05; CTL-01 | Reject missing, stale or declined acceptance; exception policy independently assessed",Proposed Must / not approved
+TL-FR-025,FR,"Use idempotent servicing command and reconcile actual terms, amount and reference",Extension,G-06; CTL-01 | Unknown result stays on hold; duplicate cannot post twice,Proposed Must / not approved
+TL-FR-026,FR,"Provide MI with defined denominator, exception ageing and drilldown",Extension,TL-BR-006 | Counts reconcile to case/event records; role filtering,Proposed Should / not approved
