@@ -1,274 +1,113 @@
 # Mortgage Forbearance Control Analysis
 
-A self-directed Technical Business Analyst case study exploring how a mortgage forbearance decision could be assessed, approved and carried through to execution with a clearer record of the evidence, rules and controls used.
+**End-to-end Technical Business Analyst portfolio case study | Irish mortgage servicing | 30 November 2026**
 
-The scenario and case data are synthetic. This repository contains business and system analysis, process models and proposed test scenarios. It does not represent a deployed system or completed implementation.
+This independent project investigates how mortgage-forbearance decisions can be assessed, approved, implemented and reconstructed from evidence. It combines business analysis, regulatory research, process and systems modelling, requirements management, an independent investment appraisal and executed SQL Server control testing.
 
-## Business Problem
+**Status:** documented BA lifecycle and agreed six-script database analysis complete; material exceptions remain open. The proposed solution has not been implemented or accepted. Business UAT, stakeholder validation, remediation and realised benefits remain unverified.
 
-In the modelled process, a customer contacts a lender because they are experiencing repayment difficulty. Information is gathered, an appropriate forbearance option is assessed, an authorised person approves the outcome, and mortgage servicing applies the agreed arrangement.
+## Business problem
 
-Across this process, the supporting evidence, decision rationale, approval and final implementation may sit across different stages or systems.
+Mortgage forbearance involves collecting borrower evidence, assessing appropriate repayment arrangements, obtaining approval and applying the agreed change in servicing systems. Handoffs can separate the decision rationale, approval evidence and implementation record.
 
-The central control question explored in this case study is:
+**Central control question:** Was the arrangement applied to the mortgage the exact version that was reviewed and approved?
 
-**Was the arrangement applied to the customer's mortgage the exact version that was reviewed and approved?**
+The original scenario models this risk rather than asserting that a particular lender operates this way. TraceLogic is the name of a proposed governance layer in this case study, not a deployed system. Detailed mortgage affordability calculations and servicing-platform internal design remain outside scope.
 
-The analysis therefore focuses not only on reaching a decision, but on maintaining a clear relationship between:
+## My role and approach
 
-* customer evidence
-* policy and business rules
-* assessment outcome
-* approval
-* subsequent changes
-* execution
-* audit history
+As an independent Technical Business Analyst, I developed the portfolio analysis and proposed control model, structured requirements and acceptance criteria as Jira-compatible work items, modelled current and future processes, and executed read-only SQL Server scripts against an existing mortgage-servicing database. The supporting documentation was developed retrospectively with AI assistance; no client engagement, actual stakeholder approval or production implementation is claimed.
 
-## Scenario
+## Portfolio navigation
 
-TraceLogic is used in this case study as the name of a **proposed decision-governance layer** around the mortgage forbearance workflow.
+The original artifacts and supplementary lifecycle and database-analysis deliverables are organised together at the repository root. The navigation below follows the consolidated structure.
 
-The proposed design introduces additional controls around evidence validation, policy evaluation, independent approval, decision versioning and execution.
-
-The diagrams represent an intended design for analysis purposes. They are not a verified description of any lender's current operating model and do not represent a deployed TraceLogic implementation.
-
-## Scope and My Role
-
-I performed the analysis as an independent Technical Business Analyst portfolio project.
-
-The work covers:
-
-* current-state process modelling
-* proposed future-state process design
-* role and system-boundary analysis
-* high-level data movement
-* approval and segregation-of-duties controls
-* exception handling
-* decision-version control
-* execution-result handling
-* proposed functional test scenarios
-
-The analysis focuses on the control path from initial case intake through assessment, approval and execution.
-
-Detailed mortgage affordability calculations and the internal design of a mortgage servicing platform are outside the documented scope.
-
-No client engagement, stakeholder workshops, production-system access or live customer data were used in this project.
-
-## Analysis Approach
-
-The case study follows the mortgage forbearance decision from initial customer contact through to implementation.
-
-The analysis considers:
-
-1. how information enters the process
-2. where evidence must be checked
-3. how policy and business rules affect the decision
-4. where independent approval should occur
-5. what happens when a case changes after approval
-6. how the approved decision is passed for execution
-7. how execution failures and mismatches should be handled
-8. what information should remain available for later review
-
-The current-state model is used to identify potential handoff and control weaknesses.
-
-The proposed future-state model then introduces explicit control points and exception paths to address those weaknesses.
-
-## Key Deliverables
-
-| Deliverable | What it demonstrates |
+| Lifecycle area | Deliverables |
 | --- | --- |
-| [Business Problem and Scope](analysis/TL-E01-business-problem-and-scope.pdf) | Defines the modelled business problem, scope boundaries, stakeholders, assumptions, success measures and open questions for the mortgage-forbearance case study. |
-| [Requirements, Rules and NFR Catalogue](analysis/TL-E02-requirements-rules-and-nfr-catalogue.pdf) | Defines the business requirements, functional requirements, business rules, exception rules and non-functional requirements used across the analysis. |
-| [Prioritised User Stories and Acceptance Criteria](analysis/TL-E03-prioritised-user-stories-and-acceptance-criteria.pdf) | Shows how requirements were translated into eight prioritised Jira user stories with acceptance criteria and requirements traceability. |
-| [Jira User Story Evidence](jira/jira-mortgage-forbearance-user-stories.xlsx) | Consolidates the Jira delivery items from SCRUM-1 through SCRUM-8, including story details, priorities, acceptance criteria and activity history. |
-| [Current-state process](diagrams/current-state-mortgage-forbearance.png) · [editable source](diagrams/current-state-mortgage-forbearance.drawio) | Models the current process handoffs and the potential evidence and control gaps used as assumptions for the analysis. |
-| [Future-state process](diagrams/future-state-mortgage-forbearance.png) · [editable source](diagrams/future-state-mortgage-forbearance.drawio) | Models the proposed governance gates from controlled case creation through assessment, approval, execution and outcome recording. |
-| [System context](diagrams/system-context.drawio) | Shows the proposed actors, policy source, TraceLogic governance boundary and mortgage-servicing interaction. |
-| [Data flow](diagrams/data-flow.drawio) | Shows the conceptual movement of case information, policy inputs, approval information and execution results. |
-| [Decision and exception flow](diagrams/decision-and-exception-flow.drawio) | Models control paths for missing evidence, policy exceptions, approval, version mismatch and execution failure. |
-| [Test scenarios and traceability workbook](testing/mortgage-forbearance-test-scenarios.xlsx) | Contains thirteen proposed functional, control and exception test scenarios, together with requirements, rules, NFRs, open issues and traceability. All scenarios remain **Not Run**. |
+| Initiation and planning | [Original problem and scope](analysis/TL-E01-business-problem-and-scope.pdf); [Charter and BA plan](analysis/04-charter-and-ba-plan.md) |
+| Strategy and business case | [Five-option appraisal and financial model](analysis/05-business-case.md); [BA master workbook](registers/mortgage-ba-master.xlsx) |
+| Discovery and stakeholders | [Discovery, elicitation and stakeholder analysis](analysis/06-discovery-and-stakeholders.md); [RACI](registers/raci.csv) |
+| Process and change analysis | [AS-IS](diagrams/current-state-mortgage-forbearance.png) · [TO-BE](diagrams/future-state-mortgage-forbearance.png); [Gap analysis and target operating model](analysis/07-current-future-state.md) |
+| Regulatory controls | [Irish regulatory assessment](analysis/08-regulatory-assessment.md); [Control mapping](registers/regulatory-controls.csv) |
+| Requirements and rules | [Original catalogue](analysis/TL-E02-requirements-rules-and-nfr-catalogue.pdf); [Extended requirements](registers/requirements.csv); [Lifecycle management](analysis/09-requirements-lifecycle.md) |
+| Agile delivery | [Original prioritised stories](analysis/TL-E03-prioritised-user-stories-and-acceptance-criteria.pdf); [Jira evidence](jira/jira-mortgage-forbearance-user-stories.xlsx); [Proposed additional stories](registers/proposed-stories.csv) |
+| Technical BA | [System context](diagrams/system-context.drawio), [data flow](diagrams/data-flow.drawio), [decision and exception flow](diagrams/decision-and-exception-flow.drawio); [Proposed data and integration design](analysis/10-data-and-integration.md) |
+| Existing database analysis | [Actual data dictionary](registers/actual-data-dictionary.csv); [Candidate relationships](registers/candidate-relationships.csv); [SQL scripts 01–06](sql/) |
+| Verification and traceability | [Original test workbook](testing/mortgage-forbearance-test-scenarios.xlsx); [Expanded UAT design](registers/uat.csv); [Traceability](registers/traceability.csv); [Executed database test register](registers/database-test-results.csv) |
+| Investigation and remediation | [Final assessment](evidence/final-control-assessment.md); [Targeted results](registers/targeted-investigation-results.csv); [Defect candidates](registers/defect-candidate-register.csv); [Follow-up SQL](sql/06-targeted-investigation.sql) |
+| Implementation and evaluation | [Proposed transition and benefits plan](analysis/12-transition-and-benefits.md); [Closure and BABOK coverage](analysis/13-closure-and-coverage.md) |
 
-The editable diagrams can be opened using diagrams.net / draw.io.
+## Business case and options appraisal
 
-PNG previews are included for the current-state and future-state process maps so the main workflow can be reviewed directly from GitHub.
+Five alternatives were considered: retain the current process, improve manual controls, enhance the servicing system, introduce a workflow platform, or introduce the proposed TraceLogic governance layer.
 
-## Key Analysis Observations
+Under the illustrative base-case financial assumptions, enhancing the servicing system has the highest three-year NPV (approximately €41,590) and weighted appraisal score. Manual safeguards offer a lower-upfront-cost interim option. All four active options have negative NPV in the downside sensitivity. The analysis does not preselect TraceLogic or claim that investment is approved. Costs, volumes, adoption and benefits are assumptions, not actual lender results or supplier quotes.
 
-### Evidence and decision information can become separated
+## Process and control design
 
-The modelled current process contains multiple handoffs between information collection, assessment, approval and implementation.
+The proposed future state introduces mandatory evidence validation, policy evaluation, independent approval, explicit exception handling, controlled decision versioning, execution authorisation and an attributable audit history. Regulatory obligations and proposed internal technical controls are distinguished in the regulatory matrix. No specific governance software is asserted to be legally mandated.
 
-This creates the possibility that supporting evidence, approval rationale and implementation instructions could become separated.
+| Current-state model | Proposed future-state model |
+| --- | --- |
+| ![Current state](diagrams/current-state-mortgage-forbearance.png) | ![Future state](diagrams/future-state-mortgage-forbearance.png) |
 
-This is a **scenario assumption used for analysis**, not a measured finding about a real lender.
+Editable diagram sources are retained in `diagrams/`.
 
-### Approval alone does not guarantee correct execution
+## Executed SQL Server analysis
 
-An approved decision can still create risk if the case changes after approval or if the version sent for execution differs from the version originally approved.
+Six read-only scripts were executed on 30 November 2026 against an existing mortgage-servicing database. The scope includes schema profiling, referential integrity, approval and execution controls, financial arithmetic, reporting readiness and targeted investigation.
 
-The proposed process therefore introduces a comparison between the approved decision version and the version submitted for execution.
+| Evidence measure | Result |
+| --- | ---: |
+| Database objects profiled | 54 |
+| Columns documented | 412 |
+| Change requests | 20,080 |
+| Change request events | 53,995 |
+| Relationship checks | 31 (4 flagged) |
+| Initial control check IDs | 21 (7 flagged) |
+| Follow-up diagnostic observations | 13 |
+| Open investigation/defect candidates | 22 |
 
-### Exceptions require explicit control paths
+The existing SQL Server database supersedes the earlier SQLite fixture for database analysis. The populated final evidence register records the executed database checks; proposed application UAT remains separate. The conceptual future-state data model remains a proposed design, not a description of physical source tables. No data was modified.
 
-The proposed flow treats exceptions as part of the process rather than as informal deviations.
+### Key findings
 
-Examples modelled include:
+| Observation | Result | Interpretation |
+| --- | ---: | --- |
+| Restructure/change request loan mismatch | 30,000 | All matched references point to different known loan groups |
+| Override/change request loan mismatch | 5,060 | Same systemic reference inconsistency |
+| Executed requests with neither approval flag nor Approved event | 91 of 16,289 | Approval applicability and external evidence require confirmation |
+| Executed requests with first execution date before first approval date | 2,442 (14.99%) | Recorded chronology discrepancy; day-level dates cannot establish same-day sequence |
+| Multiple execution events on executed requests | 44 | Repeated events, not proven duplicate financial postings |
+| Unexecuted requests with an execution event | 16 | Flag/event inconsistency |
+| Execution events before request raised date | 60 | Separate chronology finding; overlap unknown |
+| Missing-parent relationship exceptions | 255 | No visible foreign-key enforcement; relationship semantics require validation |
+| Invalid arrangement date ranges | 70 | Candidate validity exceptions |
+| Same-loan transfer records | 50 | Business-rule applicability requires confirmation |
+| Debit/credit arithmetic differences | 65 rows; 11,753.87 gross absolute difference | Monetary units and accounting treatment not verified |
+| Instalment component differences | 111 rows; 34,886.84 gross absolute difference | Not a verified loss |
+| Reporting readiness | 4/4 available balance months and 21/21 repayment months blocked | No certified monthly portfolio output returned |
 
-* incomplete or missing evidence
-* policy exceptions
-* attempted self-approval
-* material case change following approval
-* duplicate authorisation
-* decision-version mismatch
-* mortgage servicing execution failure
+The 60-event aggregate difference was reconciled: 44 additional events on executed requests plus 16 events on requests marked unexecuted. This does not resolve the underlying event discrepancies. The cross-group reference mismatch suggests a systemic source-mapping or dataset-generation issue; the root cause is not proven. Counts can overlap and must not be added as unique affected loans or losses.
 
-## Proposed Control Model
+## Testing and requirements traceability
 
-The future-state analysis introduces several control concepts.
+The original requirements, eight Jira stories and thirteen test scenarios retain their identifiers. The extended portfolio contains 60 requirements and control items and 42 proposed UAT scenarios. The database results provide separate executed analytical evidence, not application-level acceptance evidence. Zero flagged rows indicate no exception detected within the tested predicate and population, not proof of full control effectiveness.
 
-### Evidence Validation
+The existing database does not establish exact approved decision-version identity, single-use execution tokens, frozen policy snapshots, approval authority permissions or formal borrower acceptance. These controls remain proposed and unverified. Business UAT remains **Not Run**.
 
-Required evidence should be present before the case progresses to decision and approval.
+## Recommendations and closure
 
-### Policy Evaluation
+- Investigate authoritative loan-reference mappings and data provenance before reconciling restructures and overrides to approvals.
+- Validate approval applicability, chronology and event cardinality with business owners and authoritative servicing records.
+- Confirm accounting sign, component and rounding rules before any financial correction.
+- Resolve reporting-quality exceptions before certifying management information.
+- Record remediation, acceptance decisions and retest results only if further work is authorised.
 
-The proposed decision should be assessed against the relevant policy or business rules.
+The documented BA lifecycle and agreed SQL investigation are complete for this portfolio exercise. No claim is made that identified defects have been remediated, that a solution was deployed, or that benefits were realised. The proposed implementation, benefits framework and closure assessment document the remaining validation gates rather than inventing outcomes.
 
-### Independent Approval
+## Tools and evidence boundaries
 
-Where approval is required, the approving role should be independent from the person who performed the original assessment.
+Jira-compatible work items, diagrams.net, Microsoft Excel, SQL Server and SQL Server Management Studio (SSMS); AI-assisted analytical documentation. The original scenario is synthetic. The existing database's provenance and publication permissions require confirmation before releasing any outputs publicly. Do not publish raw borrower details, loan identifiers, internal notes, credentials or sensitive database exports. Publish only reviewed, appropriately anonymised evidence and aggregate findings; keep raw RPT exports and ZIP archives outside the public Git repository unless expressly cleared.
 
-### Decision Version Control
-
-Material changes after approval should invalidate or supersede the previous approval rather than allowing an outdated decision to proceed.
-
-### Controlled Execution
-
-The version submitted for execution should correspond to the version that was approved.
-
-### Execution Result
-
-The process should capture whether the servicing action succeeded, failed or requires further intervention.
-
-### Audit History
-
-Evidence, decision rationale, approvals, changes and execution results should remain linked so that the history of the case can later be reconstructed.
-
-## Test Design
-
-The repository includes thirteen proposed test scenarios covering normal processing, control failures, exception handling and traceability gaps identified during requirements reconciliation.
-
-The scenarios include cases relating to:
-
-* successful approval and execution
-* missing evidence
-* policy exceptions
-* segregation of duties
-* stale approval after a material change
-* duplicate authorisation
-* decision-version mismatch
-* execution failure
-
-The workbook records expected outcomes but does not contain executed test evidence.
-
-All scenarios are therefore intentionally marked **Not Run**.
-
-## Technical Scope
-
-The technical component of this case study consists of conceptual system analysis, data-flow modelling, control logic and test design.
-
-The repository does not claim an implemented integration, database solution, API, runnable application or executed testing.
-
-The purpose of the project is to demonstrate how a Technical Business Analyst can translate an operational control problem into clearer process behaviour, system boundaries, exception handling and testable requirements.
-
-## Traceability 
-
-The repository now includes documented functional requirements, business rules, exception rules and non-functional requirements referenced by the proposed test scenarios.
-
-A traceability matrix links requirements and rules to Jira user stories, acceptance criteria and proposed test scenarios.
-
-The reconciliation identified several direct-test coverage gaps, which were addressed by adding scenarios for decision rationale, approval outcomes and controlled decision-version creation.
-
-Traceability currently demonstrates design coverage only. The test scenarios have not been executed, so the matrix does not represent verified implementation behaviour.
-
-## Project Status
-
-### Current Scope Complete
-
-The defined analysis and design scope for this case study is complete.
-
-Completed deliverables include:
-
-* business problem, scope, assumptions and open-question definition
-* business, functional and non-functional requirements
-* business rules and exception rules
-* eight prioritised Jira user stories with acceptance criteria
-* current-state mortgage-forbearance process model
-* proposed future-state process model
-* system-context analysis
-* conceptual data-flow analysis
-* decision and exception modelling
-* requirements, rules, Jira and test traceability
-* thirteen proposed functional, control and exception test scenarios
-* consolidated Jira delivery evidence
-* Confluence-derived analysis documentation
-* repository documentation and evidence packaging
-
-The proposed test scenarios remain intentionally marked Not Run because the repository does not contain an implemented system against which execution evidence can be produced.
-
-Open requirements and coverage gaps documented within the project remain visible where validation would require stakeholder confirmation, production-system access, agreed operational targets or an implemented solution. These are project limitations rather than incomplete deliverables within the current scope.
-
-## Potential future extensions
-
-The project may be extended in future where additional analysis provides genuine value. Potential extensions include:
-
-* data dictionary
-* iinterface contract
-* additional test execution evidence if an appropriate implementation becomes available
-* test execution evidence if an appropriate implementation becomes available
-
-## Tools
-
-The project deliverables were created using:
-
-- Confluence for business analysis documentation, requirements, rules, NFRs and traceability documentation
-- Jira for prioritised user stories, acceptance criteria and delivery-item tracking
-- diagrams.net / draw.io for process, system-context, data-flow and decision/exception modelling
-- Microsoft Excel for test design, requirements registers, rules, open issues and traceability
-
-No SQL analysis, Postman testing, live-system testing, production implementation or client work is claimed within this repository.
-
-## Repository Structure
-
-```text
-mortgage-forbearance-control-analysis/
-│
-├── README.md
-│
-├── .gitignore
-├── .gitattributes
-│
-├── analysis/
-│   ├── TL-E01-business-problem-and-scope.pdf
-│   ├── TL-E02-requirements-rules-and-nfr-catalogue.pdf
-│   └── TL-E03-prioritised-user-stories-and-acceptance-criteria.pdf
-│
-├── jira/
-│   └── jira-mortgage-forbearance-user-stories.xlsx
-│
-├── diagrams/
-│   ├── current-state-mortgage-forbearance.png
-│   ├── current-state-mortgage-forbearance.drawio
-│   ├── future-state-mortgage-forbearance.png
-│   ├── future-state-mortgage-forbearance.drawio
-│   ├── system-context.drawio
-│   ├── data-flow.drawio
-│   └── decision-and-exception-flow.drawio
-│
-└── testing/
-    └── mortgage-forbearance-test-scenarios.xlsx
-```
-
-## Disclaimer
-
-This is a self-directed portfolio case study using a synthetic scenario and synthetic data. It is intended to demonstrate Technical Business Analyst analysis and documentation skills and should not be interpreted as a production implementation, a description of a specific lender's operating model, or evidence of client work.
+This is a self-directed portfolio case study, not client work, a live lender audit, legal advice, or a certification of regulatory compliance.
