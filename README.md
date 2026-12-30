@@ -108,7 +108,7 @@ The documented BA lifecycle and agreed SQL investigation are complete for this p
 
 ## Tools and evidence boundaries
 
-Jira-compatible work items, diagrams.net, Microsoft Excel, SQL Server and SQL Server Management Studio (SSMS); AI-assisted analytical documentation. The original scenario is synthetic. The existing database's provenance and publication permissions require confirmation before releasing any outputs publicly. Do not publish raw borrower details, loan identifiers, internal notes, credentials or sensitive database exports. Publish only reviewed, appropriately anonymised evidence and aggregate findings; keep raw RPT exports and ZIP archives outside the public Git repository unless expressly cleared.
+Jira-compatible work items, diagrams.net, Microsoft Excel, SQL Server and SQL Server Management Studio (SSMS); AI-assisted analytical documentation. The original scenario is synthetic. 
 The mortgage-servicing dataset is synthetic, and all customer
 records are fictional. See [Data Provenance](DATA_PROVENANCE.md)
 for further details.
