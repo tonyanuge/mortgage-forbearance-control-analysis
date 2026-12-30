@@ -32,7 +32,7 @@ The original artifacts and supplementary lifecycle and database-analysis deliver
 | Requirements and rules | [Original catalogue](analysis/TL-E02-requirements-rules-and-nfr-catalogue.pdf); [Extended requirements](registers/requirements.csv); [Lifecycle management](analysis/09-requirements-lifecycle.md) |
 | Agile delivery | [Original prioritised stories](analysis/TL-E03-prioritised-user-stories-and-acceptance-criteria.pdf); [Jira evidence](jira/jira-mortgage-forbearance-user-stories.xlsx); [Proposed additional stories](registers/proposed-stories.csv) |
 | Technical BA | [System context](diagrams/system-context.drawio), [data flow](diagrams/data-flow.drawio), [decision and exception flow](diagrams/decision-and-exception-flow.drawio); [Proposed data and integration design](analysis/10-data-and-integration.md) |
-| Existing database analysis | [Actual data dictionary](registers/actual-data-dictionary.csv); [Candidate relationships](registers/candidate-relationships.csv); [SQL scripts 01–06](sql/) |
+| Synthetic database analysis | [Actual data dictionary](registers/actual-data-dictionary.csv); [Candidate relationships](registers/candidate-relationships.csv); [SQL scripts 01–06](sql/) |
 | Verification and traceability | [Original test workbook](testing/mortgage-forbearance-test-scenarios.xlsx); [Expanded UAT design](registers/uat.csv); [Traceability](registers/traceability.csv); [Executed database test register](registers/database-test-results.csv) |
 | Investigation and remediation | [Final assessment](evidence/final-control-assessment.md); [Targeted results](registers/targeted-investigation-results.csv); [Defect candidates](registers/defect-candidate-register.csv); [Follow-up SQL](sql/06-targeted-investigation.sql) |
 | Implementation and evaluation | [Proposed transition and benefits plan](analysis/12-transition-and-benefits.md); [Closure and BABOK coverage](analysis/13-closure-and-coverage.md) |
@@ -55,7 +55,7 @@ Editable diagram sources are retained in `diagrams/`.
 
 ## Executed SQL Server analysis
 
-Six read-only scripts were executed on 30 November 2026 against an existing mortgage-servicing database. The scope includes schema profiling, referential integrity, approval and execution controls, financial arithmetic, reporting readiness and targeted investigation.
+Six read-only scripts were executed on 30 November 2026 against a synthetic mortgage-servicing database. The scope includes schema profiling, referential integrity, approval and execution controls, financial arithmetic, reporting readiness and targeted investigation.
 
 | Evidence measure | Result |
 | --- | ---: |
@@ -68,7 +68,7 @@ Six read-only scripts were executed on 30 November 2026 against an existing mort
 | Follow-up diagnostic observations | 13 |
 | Open investigation/defect candidates | 22 |
 
-The existing SQL Server database supersedes the earlier SQLite fixture for database analysis. The populated final evidence register records the executed database checks; proposed application UAT remains separate. The conceptual future-state data model remains a proposed design, not a description of physical source tables. No data was modified.
+The synthetic SQL Server database supersedes the earlier SQLite fixture for database analysis. The populated final evidence register records the executed database checks; proposed application UAT remains separate. The conceptual future-state data model remains a proposed design, not a description of physical source tables. No data was modified.
 
 ### Key findings
 
@@ -94,7 +94,7 @@ The 60-event aggregate difference was reconciled: 44 additional events on execut
 
 The original requirements, eight Jira stories and thirteen test scenarios retain their identifiers. The extended portfolio contains 60 requirements and control items and 42 proposed UAT scenarios. The database results provide separate executed analytical evidence, not application-level acceptance evidence. Zero flagged rows indicate no exception detected within the tested predicate and population, not proof of full control effectiveness.
 
-The existing database does not establish exact approved decision-version identity, single-use execution tokens, frozen policy snapshots, approval authority permissions or formal borrower acceptance. These controls remain proposed and unverified. Business UAT remains **Not Run**.
+The synthetic SQL Server database does not establish exact approved decision-version identity, single-use execution tokens, frozen policy snapshots, approval authority permissions or formal borrower acceptance. These controls remain proposed and unverified. Business UAT remains **Not Run**.
 
 ## Recommendations and closure
 
