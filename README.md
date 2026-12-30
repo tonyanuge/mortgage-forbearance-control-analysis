@@ -16,7 +16,7 @@ The original scenario models this risk rather than asserting that a particular l
 
 ## My role and approach
 
-As an independent Technical Business Analyst, I developed the portfolio analysis and proposed control model, structured requirements and acceptance criteria as Jira-compatible work items, modelled current and future processes, and executed read-only SQL Server scripts against an existing mortgage-servicing database. The supporting documentation was developed retrospectively with AI assistance; no client engagement, actual stakeholder approval or production implementation is claimed.
+As an independent Technical Business Analyst, I developed the portfolio analysis and proposed control model, structured requirements and acceptance criteria as Jira-compatible work items, modelled current and future processes, and executed read-only SQL Server scripts against a synthetic mortgage-servicing database. The supporting documentation was developed retrospectively with AI assistance; no client engagement, actual stakeholder approval or production implementation is claimed.
 
 ## Portfolio navigation
 
